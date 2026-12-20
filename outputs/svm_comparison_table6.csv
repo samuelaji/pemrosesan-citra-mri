@@ -1,0 +1,5 @@
+Metode,Sensitivity (%),Specificity (%),Accuracy (%)
+Jurnal Asli: GLCM (Linear),80.0,30.0,55.0
+Jurnal Asli: HTT-GLCM (RBF),70.0,90.0,80.0
+Kelompok: GLCM (Linear),100.0,76.67,88.33
+Kelompok: HTT-GLCM (Linear),100.0,83.33,91.67

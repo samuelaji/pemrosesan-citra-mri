@@ -1,0 +1,7 @@
+Sampel,Versi,contrast_min,contrast_max,correlation_min,correlation_max,energy_min,energy_max,entropy_min,entropy_max,homogeneity_min,homogeneity_max
+Normal (Tr-no_103.jpg),Original,270.2298,635.3117,0.8551,0.9395,0.1128,0.1236,8.1323,8.4875,0.4582,0.531
+Normal (Tr-no_103.jpg),HTT Enhanced,765.1455,1664.2957,0.7604,0.8948,0.1473,0.1682,7.8698,8.2711,0.4585,0.5367
+Normal (Tr-no_103.jpg),HTT Complement,765.1455,1664.2957,0.7604,0.8948,0.1473,0.1682,7.8698,8.2711,0.4585,0.5367
+Abnormal (Tr-aug-me_40.jpg),Original,107.4735,209.3962,0.9474,0.973,0.0378,0.0429,8.9857,9.3546,0.4587,0.5168
+Abnormal (Tr-aug-me_40.jpg),HTT Enhanced,320.428,591.1682,0.8946,0.9428,0.0372,0.0433,9.4384,9.8132,0.398,0.4547
+Abnormal (Tr-aug-me_40.jpg),HTT Complement,320.428,591.1682,0.8946,0.9428,0.0372,0.0433,9.4384,9.8132,0.398,0.4547

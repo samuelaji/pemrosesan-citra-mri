@@ -1,0 +1,9 @@
+Skenario,Kernel,TN,FP,FN,TP,Sensitivity (%),Specificity (%),Accuracy (%)
+GLCM Asli,Polynomial,11,19,0,30,100.0,36.67,68.33
+GLCM Asli,Linear,23,7,0,30,100.0,76.67,88.33
+GLCM Asli,Quadratic,10,20,0,30,100.0,33.33,66.67
+GLCM Asli,RBF,22,8,1,29,96.67,73.33,85.0
+HTT-GLCM,Polynomial,11,19,0,30,100.0,36.67,68.33
+HTT-GLCM,Linear,25,5,0,30,100.0,83.33,91.67
+HTT-GLCM,Quadratic,11,19,1,29,96.67,36.67,66.67
+HTT-GLCM,RBF,24,6,1,29,96.67,80.0,88.33
